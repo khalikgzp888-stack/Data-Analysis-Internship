@@ -31,8 +31,11 @@ The dataset contains customer demographic information, service details, account 
 | Week | Task | Status |
 |------|------|--------|
 | Week 1 | Data Analysis Strategy and Planning | Completed |
-| Week 2 | Data Acquisition and Cleaning | In Progress |
+| Week 2 | Data Acquisition and Cleaning Process | Completed |
 | Week 3 | Statistical Analysis and Hypothesis Testing | Upcoming |
+| Week 4 | Data Visualization and Exploratory Analysis | Upcoming |
+| Week 5 | Advanced Data Analysis and Insights | Upcoming |
+| Week 6 | Final Analysis, Documentation and Presentation | Upcoming |
 
 ## Week 1 – Data Analysis Strategy and Planning
 
